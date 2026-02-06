@@ -1,27 +1,290 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Expense Tracker</title>
-    <link rel="stylesheet" href="./style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiant Grace Church</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <div id="app">
-        <h1>Expense Tracker</h1>
-        <form id="expense-form" >
-          <input type="text" id="description"  placeholder="Description" required>
-          <input type="number" id="amount"  placeholder="Amount" required>
-          <input type="date" id="date"  required>
-          <button class="glow-on-hover" type="submit">Add Expense</button>
-        </form>
-        <div id="expenses-list">
-          <!-- Expenses will be listed here -->
-          
-          
-        </div>
-    </div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<script src="./script.js"></script>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a class="logo" href="#top">Radiant Grace</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Toggle menu</span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+      <div id="primary-navigation" class="nav-links">
+        <a href="#about">About</a>
+        <a href="#ministries">Ministries</a>
+        <a href="#events">Events</a>
+        <a href="#sermon">Sermon</a>
+        <a href="#visit">Plan a Visit</a>
+      </div>
+      <a class="button ghost" href="#give">Give</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">A welcoming community of faith</p>
+        <h1>Find peace, purpose, and belonging at Radiant Grace Church.</h1>
+        <p class="lead">Join us for vibrant worship, life-giving community, and opportunities to serve with compassion and courage.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#visit">Plan Your Visit</a>
+          <a class="button secondary" href="#sermon">Watch Latest Sermon</a>
+        </div>
+        <div class="hero-details">
+          <div>
+            <h3>Sunday Service</h3>
+            <p>9:00 AM &amp; 11:00 AM</p>
+          </div>
+          <div>
+            <h3>Midweek Prayer</h3>
+            <p>Wednesdays at 7:00 PM</p>
+          </div>
+          <div>
+            <h3>Location</h3>
+            <p>124 Hope Avenue, Brookfield</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card reveal">
+        <h2>Experience worship with modern impact.</h2>
+        <p>Beautiful music, thoughtful teaching, and a community that believes every story matters.</p>
+        <div class="hero-card-metrics">
+          <div>
+            <strong>40+</strong>
+            <span>Small groups</span>
+          </div>
+          <div>
+            <strong>14</strong>
+            <span>Community partners</span>
+          </div>
+          <div>
+            <strong>6</strong>
+            <span>Weekly gatherings</span>
+          </div>
+        </div>
+        <a class="button soft" href="#about">Discover our story</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-header reveal">
+        <p class="eyebrow">Who we are</p>
+        <h2>Rooted in faith, inspired by love.</h2>
+        <p>Radiant Grace is a multi-generational church committed to helping people grow in their relationship with God and one another.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <h3>Spirit-filled worship</h3>
+          <p>Our gatherings blend timeless truth with contemporary worship, creating a space for heartfelt connection.</p>
+        </div>
+        <div class="about-card reveal">
+          <h3>Intentional discipleship</h3>
+          <p>Small groups and mentorship help you take meaningful steps in faith, growth, and everyday life.</p>
+        </div>
+        <div class="about-card reveal">
+          <h3>Compassionate outreach</h3>
+          <p>We serve our city through food pantry support, mentoring, and local partnerships.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section values">
+      <div class="section-header reveal">
+        <p class="eyebrow">Our values</p>
+        <h2>Centered on Jesus, shaped by community.</h2>
+      </div>
+      <div class="value-list">
+        <article class="value-card reveal">
+          <h3>Prayerful presence</h3>
+          <p>We seek God’s guidance in every decision and celebrate spiritual practices together.</p>
+        </article>
+        <article class="value-card reveal">
+          <h3>Hospitality</h3>
+          <p>Every person is welcomed, valued, and invited to participate fully in community life.</p>
+        </article>
+        <article class="value-card reveal">
+          <h3>Justice &amp; mercy</h3>
+          <p>We pursue meaningful service that reflects God’s love for our neighbors.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ministries" class="section ministries">
+      <div class="section-header reveal">
+        <p class="eyebrow">Ministries</p>
+        <h2>Spaces for every season of life.</h2>
+      </div>
+      <div class="ministry-grid">
+        <article class="ministry-card reveal">
+          <h3>Kids &amp; Families</h3>
+          <p>Creative, safe environments where children learn God’s love through music, stories, and play.</p>
+          <span>Sunday 9 AM · 11 AM</span>
+        </article>
+        <article class="ministry-card reveal">
+          <h3>Youth Collective</h3>
+          <p>A vibrant space for teens to discover identity, leadership, and community.</p>
+          <span>Wednesdays 6:30 PM</span>
+        </article>
+        <article class="ministry-card reveal">
+          <h3>Young Adults</h3>
+          <p>Gatherings focused on purpose, connection, and mission in everyday life.</p>
+          <span>Thursdays 7 PM</span>
+        </article>
+        <article class="ministry-card reveal">
+          <h3>Care &amp; Prayer</h3>
+          <p>Confidential support, prayer teams, and pastoral care for life’s biggest moments.</p>
+          <span>Daily support available</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="events" class="section events">
+      <div class="section-header reveal">
+        <p class="eyebrow">Upcoming</p>
+        <h2>Gather, celebrate, and grow together.</h2>
+      </div>
+      <div class="event-list">
+        <div class="event-card reveal">
+          <div class="event-date" aria-hidden="true">
+            <span>Oct</span>
+            <strong>12</strong>
+          </div>
+          <div>
+            <h3>Worship Night Under the Stars</h3>
+            <p>Join us for an evening of acoustic worship, prayer, and community at Brookfield Park.</p>
+          </div>
+        </div>
+        <div class="event-card reveal">
+          <div class="event-date" aria-hidden="true">
+            <span>Oct</span>
+            <strong>20</strong>
+          </div>
+          <div>
+            <h3>Neighborhood Serve Day</h3>
+            <p>Partner with local nonprofits to bring hope through acts of service across the city.</p>
+          </div>
+        </div>
+        <div class="event-card reveal">
+          <div class="event-date" aria-hidden="true">
+            <span>Nov</span>
+            <strong>03</strong>
+          </div>
+          <div>
+            <h3>Gratitude Community Dinner</h3>
+            <p>Share a meal, stories, and thanksgiving with neighbors and friends.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sermon" class="section sermon">
+      <div class="sermon-content reveal">
+        <p class="eyebrow">Latest message</p>
+        <h2>“Anchored in Hope”</h2>
+        <p>Pastor Elise unpacks the power of hope in turbulent times and how faith anchors us in God’s promises.</p>
+        <div class="sermon-actions">
+          <a class="button primary" href="#">Watch Sermon</a>
+          <a class="button ghost" href="#">Browse Archives</a>
+        </div>
+      </div>
+      <div class="sermon-highlight reveal">
+        <div class="quote">
+          <p>“Let us hold unswervingly to the hope we profess, for He who promised is faithful.”</p>
+          <span>Hebrews 10:23</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="section-header reveal">
+        <p class="eyebrow">Stories</p>
+        <h2>Life change in community.</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card reveal">
+          <p>“Radiant Grace became our family in a new city. The people, worship, and care team helped us heal.”</p>
+          <span>— Maya, small group leader</span>
+        </article>
+        <article class="testimonial-card reveal">
+          <p>“I found purpose and friends through the outreach team. Serving here reminds me every week why faith matters.”</p>
+          <span>— Carlos, outreach volunteer</span>
+        </article>
+        <article class="testimonial-card reveal">
+          <p>“The teaching is practical, the worship is uplifting, and the atmosphere feels like home.”</p>
+          <span>— Avery, first-time guest</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="visit" class="section visit">
+      <div class="visit-card reveal">
+        <h2>Plan your visit</h2>
+        <p>We would love to meet you! From easy parking to a friendly welcome team, your first visit will feel like home.</p>
+        <ul>
+          <li>Accessible seating and childcare</li>
+          <li>Fresh coffee in the commons</li>
+          <li>Guided tour available on request</li>
+        </ul>
+        <a class="button secondary" href="#">Get directions</a>
+      </div>
+      <div class="visit-form reveal">
+        <h3>Let us know you’re coming</h3>
+        <p>Send a note and we will personally greet you.</p>
+        <form>
+          <label>
+            Name
+            <input type="text" placeholder="Your name">
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com">
+          </label>
+          <label>
+            Preferred service
+            <select>
+              <option>9:00 AM</option>
+              <option>11:00 AM</option>
+            </select>
+          </label>
+          <button class="button primary" type="button">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="give" class="section give">
+      <div class="give-card reveal">
+        <div>
+          <p class="eyebrow">Generosity</p>
+          <h2>Give with purpose</h2>
+          <p>Your giving fuels local outreach, global missions, and life-changing ministry.</p>
+        </div>
+        <a class="button secondary" href="#">Start Giving</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <h3>Radiant Grace Church</h3>
+      <p>124 Hope Avenue, Brookfield · (555) 012-3456</p>
+    </div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#ministries">Ministries</a>
+      <a href="#events">Events</a>
+      <a href="#visit">Visit</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
 </body>
 </html>
